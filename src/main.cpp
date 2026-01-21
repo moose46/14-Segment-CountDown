@@ -181,6 +181,7 @@ void loop()
     // printDateTime(now);
     // Serial.println();
     disp.begin(DISPLAY_ADDRESS);
+
     disp.writeDigitAscii(0, now.Hour() / 10 + '0');
     disp.writeDigitAscii(1, now.Hour() % 10 + '0');
     disp.writeDigitAscii(2, now.Minute() / 10 + '0');
